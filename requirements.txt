@@ -1,0 +1,22 @@
+# ---------------------------------------------------------------------
+# Dépendances du projet "Écureuil RL" (PPO vectorisé + curriculum)
+#
+# SUR AMD / ROCm (MI300X) : remplacer la ligne `jax` par `jax[rocm]` :
+#       pip install "jax[rocm]"
+# ---------------------------------------------------------------------
+
+# Moteur de calcul (CPU par défaut ; voir note AMD plus haut)
+jax>=0.4.27
+numpy>=1.26
+
+# Réseaux + optimisation
+flax>=0.10.2
+optax>=0.2.2
+
+# Types / utilitaires RL
+chex>=0.1.86
+jumanji>=1.1.0
+
+# Visualisation (courbes d'apprentissage + démo pygame)
+matplotlib>=3.8
+pygame>=2.5
